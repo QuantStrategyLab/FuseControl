@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Rules for AI assistants and maintainers in `QuantStrategyLab/FuseControl`. Reusable PR governance actions live in `Pigbibi/PrGovernance`.
+Rules for AI assistants and maintainers in `QuantStrategyLab/FuseControl`. Reusable PR governance actions live in `CodeGovernanceLab/PrGovernance`.
 
 ## What this repository is
 
