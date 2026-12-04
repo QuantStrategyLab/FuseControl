@@ -10,3 +10,4 @@ source_modules =
     fuse_engine
 forbidden_modules =
     fuse_gate
+allow_indirect_imports = false
