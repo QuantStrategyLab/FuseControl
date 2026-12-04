@@ -1,0 +1,12 @@
+[importlinter]
+root_packages =
+    fuse_engine
+    fuse_gate
+
+[importlinter:contract:engine_no_gate]
+name = Core fuse_engine must not import fuse_gate wrapper
+type = forbidden
+source_modules =
+    fuse_engine
+forbidden_modules =
+    fuse_gate
