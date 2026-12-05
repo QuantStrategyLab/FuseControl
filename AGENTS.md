@@ -14,7 +14,9 @@ FUSE breaker specification and reference engine for QuantStrategyLab (`FUSE-1`).
 ## Local checks
 
 ```sh
-python3 -m unittest discover -s tests -p "test_*.py"
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3 -B -m unittest discover -s tests -p "test_*.py"
+ruff check .
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src lint-imports
 ```
 
 ## Naming and documentation
